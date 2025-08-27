@@ -1,0 +1,227 @@
+html {
+  font-size: 10px;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  font-size: 1.6rem;
+  line-height: 1.8;
+  margin: 0;
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+  padding: 20px;
+  color: #000000;
+  text-align: left; /* Left align text */
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  body {
+    background: linear-gradient(135deg, #2C3E50, #4CA1AF);
+    color: #f4f4f4;
+  }
+  #main {
+    background: rgba(30, 30, 30, 0.9);
+  }
+  a {
+    color: #a3d8ff;
+  }
+  a:visited {
+    color: #d1a3ff;
+  }
+}
+
+#main {
+  max-width: 900px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: #000000;
+  text-align: left; /* Keep content left-aligned */
+}
+
+#main:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+h1 {
+  font-size: 4rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #000000;
+}
+
+p, em, li, h3, blockquote, figcaption {
+  color: #000000;
+}
+
+#img-div {
+  background: white;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin: 25px 0;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  height: auto;
+  border-radius: 8px;
+  margin-right: auto; /* Push image to the left */
+}
+
+#img-caption {
+  margin: 15px 0 5px 0;
+  font-size: 1.4rem;
+}
+
+#tribute-info {
+  max-width: 650px;
+  margin: 0 auto;
+  text-align: left; /* Keep tribute info aligned left */
+}
+
+ul {
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+  line-height: 1.6;
+  padding-left: 0;
+}
+
+li {
+  margin: 12px 0;
+}
+
+blockquote {
+  font-style: italic;
+  max-width: 600px;
+  margin: 20px auto 40px auto;
+  padding-left: 15px;
+  border-left: 4px solid #74ebd5;
+  border-right: none;
+}
+html {
+  font-size: 10px;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  font-size: 1.6rem;
+  line-height: 1.8;
+  margin: 0;
+  background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+  padding: 20px;
+  color: #000000;
+  text-align: left; /* Left align text */
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  body {
+    background: linear-gradient(135deg, #2C3E50, #4CA1AF);
+    color: #f4f4f4;
+  }
+  #main {
+    background: rgba(30, 30, 30, 0.9);
+  }
+  a {
+    color: #a3d8ff;
+  }
+  a:visited {
+    color: #d1a3ff;
+  }
+}
+
+#main {
+  max-width: 900px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: #000000;
+  text-align: left; /* Keep content left-aligned */
+}
+
+#main:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+h1 {
+  font-size: 4rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #000000;
+}
+
+p, em, li, h3, blockquote, figcaption {
+  color: #000000;
+}
+
+#img-div {
+  background: white;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin: 25px 0;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  height: auto;
+  border-radius: 8px;
+  margin-right: auto; /* Push image to the left */
+}
+
+#img-caption {
+  margin: 15px 0 5px 0;
+  font-size: 1.4rem;
+}
+
+#tribute-info {
+  max-width: 650px;
+  margin: 0 auto;
+  text-align: left; /* Keep tribute info aligned left */
+}
+
+ul {
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+  line-height: 1.6;
+  padding-left: 0;
+}
+
+li {
+  margin: 12px 0;
+}
+
+blockquote {
+  font-style: italic;
+  max-width: 600px;
+  margin: 20px auto 40px auto;
+  padding-left: 15px;
+  border-left: 4px solid #74ebd5;
+  border-right: none;
+}
+
